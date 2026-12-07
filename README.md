@@ -5,7 +5,7 @@
 
 **A nine-channel infrared reflective sensor array for line-following robots.**
 
-[![Buy Now](https://img.shields.io/badge/BUY%20NOW-Molybdenum%20Studios-0A2540?style=for-the-badge)](https://moly-dashboard.vercel.app/admin/profiles)
+[![Buy Now](https://img.shields.io/badge/BUY%20NOW-Molybdenum%20Studios-0A2540?style=for-the-badge)](https://molybdenum-studios-store.vercel.app/products/array)
 
 <!-- BUY BUTTON: to change the destination, replace the URL inside the (...) above. -->
 
@@ -56,7 +56,7 @@ Renders and drawings are labelled as such. Add new images to `Product-Images/` a
 
 <div align="center">
 
-[![Buy the 9-Sensor Array](https://img.shields.io/badge/BUY%20THE%209--SENSOR%20ARRAY-Visit%20our%20website-0A2540?style=for-the-badge)](https://moly-dashboard.vercel.app/admin/profiles)
+[![Buy the 9-Sensor Array](https://img.shields.io/badge/BUY%20THE%209--SENSOR%20ARRAY-Visit%20our%20website-0A2540?style=for-the-badge)](https://molybdenum-studios-store.vercel.app/products/array)
 
 </div>
 
@@ -70,46 +70,73 @@ Rows marked **Link coming soon** are placeholders. To fill one in, replace the t
 
 | Resource | Link |
 |---|---|
-| User manual (PDF) | [Manual/User-Manual.pdf](Manual/User-Manual.pdf) |
-| User manual (Word) | _Link coming soon_ <!-- ADD LINK: Manual/User-Manual.docx --> |
-| Datasheet (PDF) | _Link coming soon_ <!-- ADD LINK: Datasheet/9-Sensor-Array-Datasheet.pdf --> |
-| Datasheet (Word) | _Link coming soon_ <!-- ADD LINK: Datasheet/9-Sensor-Array-Datasheet.docx --> |
-| Arduino Nano + multiplexer application note | _Link coming soon_ <!-- ADD LINK --> |
-| Companion app (download / QR code) | _Link coming soon_ <!-- ADD LINK --> |
-| Example code / firmware | _Link coming soon_ <!-- ADD LINK --> |
-| Website | _Link coming soon_ <!-- ADD LINK --> |
-| Support / contact | _Link coming soon_ <!-- ADD LINK --> |
-| Social media | _Link coming soon_ <!-- ADD LINK --> |
+| User manual (PDF) | [Download User Manual](Manual/ROBOCal_9-Sensor_Array_User_Manual_VisibleLight_FIXED.pdf) |
+| Datasheet (PDF) | [Download Datasheet](Datasheet/ROBOCal_MS-R9IR-V1_Datasheet.pdf) |
+| Arduino Nano + multiplexer application note | [Arduino Nano Documentation](Circuits/Arduino-Nano/) |
+| Companion app | [ROBOCal Line Follower Controller](https://molybdenum-studios-store.vercel.app/software/robocal-line-follower-robot-controller) |
+| Example code / firmware | [Firmware and Example Code](Code/) |
+| Website | [Molybdenum Studios](https://molybdenum-studios-store.vercel.app/) |
+| Support / contact | [molybdenum.studios.teams@gmail.com](mailto:molybdenum.studios.teams@gmail.com) |
+| Instagram | [@molybdenum.studios](https://www.instagram.com/molybdenum.studios/) |
 
 ---
 
+
 ## Product Overview
 
-The 9-Sensor Line Follower Array is a sensor board that tells a robot where a line is on the ground. Each of its nine channels pairs one infrared **emitter** (the clear/white component) with one infrared **receiver** (the black component). The emitter shines infrared light down at the surface and the receiver measures how much comes back. Light surfaces generally reflect more and dark lines generally reflect less, so each channel gives your controller an analog reading of what is underneath it. Which way the reading moves (white high or white low) depends on the receiver circuit and your software, so always calibrate the actual board.
+The **Molybdenum Studios ROBOCal 9-Sensor Array** is a nine-channel reflective sensing module designed for line-following robots, autonomous mobile robots, and robotics development projects. It provides a wider sensing area and more detailed line-position information than conventional 3-sensor and 5-sensor arrays.
 
-**Why nine positions?** With several sensors side by side, the robot can see not only *whether* it is on the line but *how far off-centre* it is. More positions across the width means finer position estimates and a better chance of still seeing the line during sharp turns, which helps smooth steering such as PID control.
+Unlike traditional infrared-based reflective sensor modules, ROBOCal uses **visible white-light emitters** paired with individual light-sensitive receivers. Each sensing channel illuminates the surface beneath the board and detects the reflected light, allowing the connected microcontroller to distinguish between different surface conditions, such as a dark line on a white background.
 
-**Sensor spacing.** Neighbouring sensors are spaced approximately **15 mm** apart (centre to centre), and the board is about 120 mm long, so it covers a wider strip of track than typical 5-sensor modules.
+### Nine Independent Sensing Channels
 
-**Emitter control (`L` pin).** The `L` input switches the infrared emitters through an **AO3400A** MOSFET, so the controller can turn the emitters on and off, for example to compare readings with and without emitters while testing.
+The array features nine sensing channels arranged in a straight line, with approximately **15 mm centre-to-centre spacing** between adjacent sensors. This arrangement provides a broad detection area, allowing a robot to detect line positions, track deviations, curves, and intersections more effectively.
 
-**Optional bypass jumper.** A small solder jumper lets you keep the emitters permanently powered if you do not want software control. Follow the user manual and only bridge the designated pads.
+Each channel provides an individual analog output, giving the microcontroller access to the readings from all nine sensing positions. These readings can be processed using different line-following algorithms, including proportional (P), proportional-derivative (PD), and proportional-integral-derivative (PID) control.
 
-> **Note:** The supplied manual describes `L` as ON/OFF switching and does not claim analog brightness control. That claim should be added only after the final circuit is verified.
+### Visible White-Light Sensing
+
+ROBOCal uses dedicated white-light emitters and light-sensitive receivers for reflective surface detection. The emitters illuminate the track, while the receivers measure the reflected light.
+
+This sensing arrangement allows the controller to distinguish between dark and light surfaces through analog readings. Actual readings depend on surface reflectivity, sensor mounting height, ambient lighting, and calibration.
+
+### Emitter Control
+
+The array includes a dedicated **L (Light Control)** input that allows the connected microcontroller to switch the sensing emitters ON or OFF.
+
+This feature provides additional flexibility during development, testing, and calibration. The board also includes an optional solder-jumper bypass for keeping the emitters permanently powered when external control is not required.
+
+### Designed for Multiple Controllers
+
+ROBOCal is designed to work with different embedded platforms, including ESP32-S3, ESP32 DevKit, and Arduino Nano with an external analog multiplexer.
+
+The nine individual analog outputs allow developers to integrate the array into custom robot controllers and implement their own sensing, calibration, and motion-control algorithms.
+
+### Built for Robotics Development
+
+Whether used in university projects, robotics competitions, educational platforms, or autonomous mobile robots, the ROBOCal 9-Sensor Array provides a practical sensing platform for developing more responsive and accurate line-following systems.
+
+**Developed and manufactured by Molybdenum Studios.**
 
 ---
 
 ## Key Features
 
-- 9 infrared reflective sensing channels (S1 to S9), each with a separate emitter and receiver
-- Approximately 15 mm sensor-to-sensor spacing
-- 9 analog sensor outputs
-- Emitter control input `L` using an AO3400A MOSFET
-- Optional solder bypass to keep the emitters always on
-- 5 V operating voltage (per user manual)
-- Operating temperature listed in the manual as -10 °C to 80 °C
-- Board approximately 120.32 mm × 32.17 mm (see the mechanical drawing in the gallery)
-- Documented for ESP32-S3 (recommended), classic ESP32 DevKit, and Arduino Nano (with an external analog multiplexer)
+- **9 Independent Sensing Channels:** Nine individual reflective sensing channels for detailed line-position detection.
+- **Visible White-Light Sensing:** Dedicated white-light emitters paired with light-sensitive receivers for reflective surface detection.
+- **15 mm Sensor Spacing:** Approximately 15 mm centre-to-centre spacing between adjacent sensing channels for a wide detection area.
+- **9 Analog Outputs:** Individual analog output from each sensing channel for real-time surface measurement and processing.
+- **Dedicated Emitter Control:** Onboard `L` control input allows the microcontroller to switch the sensing emitters ON or OFF.
+- **Emitter Bypass Jumper:** Optional solder-jumper configuration for keeping the emitters permanently powered without external control.
+- **5 V Operating Voltage:** Designed for operation with a 5 V supply.
+- **Multiple Controller Compatibility:** Supports ESP32-S3, ESP32 DevKit, and Arduino Nano with an external analog multiplexer.
+- **PID Control Compatibility:** Suitable for implementing P, PD, and PID-based line-following algorithms.
+- **Wide-Area Line Detection:** Nine sensing positions help detect line deviations, curves, and intersections.
+- **Robotics Development Ready:** Suitable for educational robotics, university projects, competitions, and autonomous mobile robots.
+- **Developer-Friendly Documentation:** Includes hardware documentation, circuit diagrams, a user manual, datasheet, and companion software.
+- **Individually Tested Hardware:** Each manufactured board is tested to help ensure reliable operation before distribution.
+- **Designed and Manufactured by Molybdenum Studios:** Original product development, PCB design, and hardware manufacturing.
+
 
 Items still requiring confirmation (supply current, sensor output voltage range, sensing height) are listed in the manual and datasheet placeholders rather than guessed here.
 
@@ -144,6 +171,7 @@ Each controller has its own folder because analog inputs, voltage levels and usa
 |---|---|
 | `Product-Images/` | Product images, 3D renders and the mechanical drawing |
 | `Circuits/` | One sub-folder per controller with its diagram (PNG and PDF) and wiring notes |
+| `Code/` | Contain Example Firmware |
 | `Manual/` | User manual |
 | `Datasheet/` | Datasheet (to be added) |
 | `scripts/` | `generate_readme_gallery.py` (refresh the gallery) and `check_repo.py` (check files and links) |
@@ -173,9 +201,51 @@ Corrections and improvements to the documentation are welcome. Please open an is
 
 ---
 
-## License
+## License and Intellectual Property
 
-**License: to be selected by the repository owner.** No open-source license has been chosen yet. See [LICENSE](LICENSE) for how to complete this.
+**Copyright © 2026 Molybdenum Studios. All Rights Reserved.**
+
+The ROBOCal 9-Sensor Array repository, including its source code, firmware, PCB designs, schematics, circuit diagrams, documentation, photographs, graphics, and other original materials, is the intellectual property of **Molybdenum Studios**.
+
+This repository is publicly accessible for documentation and reference purposes only. Public availability does not grant permission to copy, reproduce, modify, redistribute, publish, or commercially exploit its contents.
+
+### Restrictions
+
+Without prior written authorization from Molybdenum Studios, you may not:
+
+- Copy, reproduce, or redistribute any part of this repository.
+- Use, incorporate, or adapt the source code or firmware in commercial products.
+- Sell, sublicense, or commercially distribute the code, designs, or their derivatives.
+- Replicate, manufacture, or commercially exploit the PCB designs or hardware documentation.
+- Publish modified or derivative versions of the original materials.
+- Claim ownership or authorship of any original work contained in this repository.
+- Remove or alter copyright notices and intellectual property attributions.
+
+### Personal and Educational Use
+
+Viewing this repository for learning, research, and educational reference is permitted.
+
+Such access does not grant a license to reproduce, modify, redistribute, manufacture, or commercially use the repository's materials.
+
+### Commercial Licensing and Permissions
+
+Businesses, manufacturers, developers, educational institutions, and other organizations interested in licensing, reproducing, integrating, or commercially using any part of this project must obtain prior written permission from Molybdenum Studios.
+
+For licensing inquiries and permissions, contact:
+
+**Email:** molybdenum.studios.teams@gmail.com
+
+### Third-Party Components
+
+Third-party libraries, tools, and components referenced in this repository remain subject to their respective owners' licenses and terms. This notice does not claim ownership over third-party intellectual property.
+
+### Legal Notice
+
+Unauthorized use, reproduction, distribution, or commercial exploitation of protected materials may constitute copyright infringement and may result in legal action under applicable intellectual property laws.
+
+**All Rights Reserved.**
+
+**Molybdenum Studios**
 
 ---
 
