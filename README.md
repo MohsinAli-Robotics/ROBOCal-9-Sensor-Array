@@ -195,6 +195,14 @@ python scripts/check_repo.py
 
 ---
 
+
+## PCB Manufacturing Partner – NextPCB
+
+Special thanks to [NextPCB](https://www.nextpcb.com/) for sponsoring the PCBs and supporting the hardware manufacturing of the ROBOCal 9-Sensor Array. Their contribution helped turn this project from a PCB design into a physical, manufactured product.
+
+
+---
+
 ## Contributing
 
 Corrections and improvements to the documentation are welcome. Please open an issue describing the problem, or a pull request with your change. For hardware facts (pinouts, ratings), include the source so it can be verified.
