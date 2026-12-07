@@ -1,9 +1,100 @@
-LICENSE NOT YET SELECTED
-========================
 
-The repository owner (Molybdenum Studios) has not yet chosen a license for
-this repository. Until one is chosen, all rights are reserved by the owner.
+PROPRIETARY LICENSE
+ALL RIGHTS RESERVED
 
-To finish: replace this file with the full text of the chosen license
-(for example MIT, Apache-2.0, CC BY-SA 4.0 for documentation, or CERN-OHL
-for hardware designs) and update the License section in README.md.
+Copyright (c) 2026 Molybdenum Studios
+
+Project: ROBOCal 9-Sensor Array
+
+OWNER
+------
+Molybdenum Studios is the owner of the original intellectual property
+contained in this repository, subject to any applicable third-party
+rights and licenses.
+
+1. OWNERSHIP
+-----------
+This repository and its original materials, including but not limited to:
+
+- Source code and firmware
+- PCB layouts and design files
+- Schematics and circuit diagrams
+- Hardware designs and technical drawings
+- Documentation, manuals, and datasheets
+- Product photographs, renders, and graphics
+- Original project files and other associated materials
+
+are protected by applicable intellectual property and copyright laws.
+
+2. RESTRICTIONS
+---------------
+Without prior written authorization from Molybdenum Studios, no person
+or organization is permitted to:
+
+- Copy, reproduce, or redistribute repository materials.
+- Modify, adapt, or create derivative works.
+- Use the source code or firmware in commercial products.
+- Sell, sublicense, or commercially distribute the code or its derivatives.
+- Manufacture or commercially reproduce the hardware designs.
+- Republish or redistribute documentation and design files.
+- Claim ownership or authorship of the original materials.
+- Remove or alter copyright and ownership notices.
+
+3. PUBLIC ACCESS
+----------------
+Public access to this repository is provided for viewing and reference
+purposes only.
+
+Viewing or accessing this repository does not grant any license,
+ownership, or permission to reuse its contents.
+
+Personal, educational, research, and commercial reuse are not
+authorized under this license without prior written permission.
+
+4. COMMERCIAL LICENSING
+-----------------------
+Commercial use, manufacturing, integration, reproduction, distribution,
+or other commercial exploitation requires a separate written agreement
+or license issued by Molybdenum Studios.
+
+Commercial licensing inquiries:
+
+Email: molybdenum.studios.teams@gmail.com
+
+5. THIRD-PARTY MATERIALS
+------------------------
+Third-party software, libraries, tools, and other materials remain
+subject to their respective owners' licenses and terms.
+
+Nothing in this license transfers ownership of third-party materials
+to Molybdenum Studios.
+
+6. NO WARRANTY
+--------------
+The repository materials are provided "AS IS", without warranties of
+any kind, to the maximum extent permitted by applicable law.
+
+7. ENFORCEMENT
+--------------
+Unauthorized copying, reproduction, modification, distribution, or
+commercial exploitation of protected materials may constitute
+infringement of intellectual property rights and may result in legal
+action under applicable laws.
+
+8. ALL RIGHTS RESERVED
+-----------------------
+All rights not expressly granted in writing by Molybdenum Studios
+are reserved.
+
+No permissions are granted by implication, estoppel, or otherwise.
+
+------------------------------------------------------------
+
+Copyright (c) 2026 Molybdenum Studios.
+All Rights Reserved.
+
+Official Website:
+https://molybdenum-studios-store.vercel.app/
+
+Contact:
+molybdenum.studios.teams@gmail.com
